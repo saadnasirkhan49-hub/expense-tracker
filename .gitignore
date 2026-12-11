@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+
+# personal data and generated files
+expenses.json
+*.budgets.json
+*.csv
+chart.png
