@@ -16,7 +16,7 @@ Data is stored in a local JSON file.
 ## Setup
 
 ```bash
-git clone https://github.com/<your-username>/expense-tracker.git
+git clone https://github.com/saadnasirkhan49-hub/expense-tracker.git
 cd expense-tracker
 # optional, for PNG charts:
 pip install -r requirements.txt
